@@ -7,6 +7,9 @@
     io = new IntersectionObserver(
       (entries) => {
         let n = 0;
+        entries.sort((a, b) =>
+          a.target.compareDocumentPosition(b.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1
+        );
         entries.forEach((e) => {
           const el = e.target;
           if (e.isIntersecting) {
