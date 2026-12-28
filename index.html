@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Йой...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 2rem 1rem;
+      background: radial-gradient(circle at 50% 0, var(--sky), var(--bg) 65%) fixed var(--bg);
+    }
+
+    .end-card {
+      width: 100%;
+      max-width: 42rem;
+      overflow: hidden;
+      border: 2px solid #b9d0f4;
+      border-radius: 1.5rem;
+      background: #fff;
+      box-shadow: 0 24px 60px -24px rgba(31, 79, 168, 0.35);
+      text-align: center;
+    }
+
+    .end-screen {
+      padding: 3.5rem 1.5rem;
+      background: radial-gradient(ellipse at 50% 30%, #1f4fa8, var(--robitnyk) 75%);
+    }
+    .end-screen h1 {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(1.4rem, 6.5vw, 2.5rem);
+    }
+
+    .end-body { padding: 2rem clamp(1.25rem, 6vw, 3rem) 2.5rem; }
+    .end-body p + p { margin-top: 0.75rem; }
+    .end-thanks { font-weight: 600; }
+    .end-body .end-thanks { color: var(--sky-text); font-size: 1.25rem; }
+
+    .end-body .end-note {
+      margin-top: 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 2px dashed #8ab9ff;
+      border-radius: 1rem;
+      background: var(--bg);
+      font-size: 1rem;
+      text-align: left;
+    }
+    .end-note strong { color: var(--sky-text); font-weight: 700; }
+
+    .end-body .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+      padding: 1rem 2rem;
+      border-color: var(--sky-text);
+      background: var(--sky-text);
+      color: #fff;
+      text-decoration: none;
+    }
+    .end-body .btn:hover { background: var(--maksym); }
+    .end-body .btn::before {
+      content: "";
+      border-block: 0.4rem solid transparent;
+      border-left: 0.65rem solid currentColor;
+    }
+  </style>
+</head>
+<body>
+  <main class="end-card">
+    <div class="end-screen">
+      <h1>Конференція завершилася!</h1>
+    </div>
+
+    <div class="end-body">
+      <p class="end-thanks">Дякуємо за Ваш інтерес до МОГЧ!</p>
+      <p>На жаль, зустріч уже відбулася, проте Ви все ще можете ознайомитися з тим, що там було, переглянувши повний запис конференції.</p>
+      <p class="end-note"><strong>Важливо:</strong> завдяки новій розробці Записуваченка Ви все ще можете проголосувати або змінити свій голос. Він вирішив додати таку можливість, оскільки Ваші голоси вже не матимуть суттєвого впливу на оголошені результати.</p>
+      <a class="btn" href="record.html">Переглянути запис</a>
+    </div>
+  </main>
+</body>
+</html>
